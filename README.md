@@ -138,7 +138,6 @@ them. Check third-party dataset terms before publishing raw data.
 
 ## 📷 Dashboard Preview
 
-Add your thumbnail or dashboard screenshots here:
 
 ``` markdown
 ![Cricket World Cup & ODI Analytics](screenshots/cricket-analytics-thumbnail.png)
@@ -150,7 +149,7 @@ Created as a portfolio project to demonstrate Microsoft Power BI, sports
 analytics, interactive reporting, and data storytelling across cricket
 tournament, player, squad, and venue performance.
 
-**Project title:** Cricket World Cup & ODI Analytics\
+**Project title:** Cricket World Cup(2023/2027) Analytics\
 **GitHub repository:** `cricket-world-cup-odi-analytics-powerbi`
 
 ------------------------------------------------------------------------
