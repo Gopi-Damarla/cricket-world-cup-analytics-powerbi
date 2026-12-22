@@ -136,12 +136,6 @@ cricket-world-cup-odi-analytics-powerbi/
 Upload the report and screenshots only if you have permission to share
 them. Check third-party dataset terms before publishing raw data.
 
-## 📷 Dashboard Preview
-
-
-``` markdown
-![Cricket World Cup & ODI Analytics](screenshots/cricket-analytics-thumbnail.png)
-```
 
 ## 👤 About
 
